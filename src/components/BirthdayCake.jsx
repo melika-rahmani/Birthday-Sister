@@ -5,7 +5,8 @@ const BirthdayCake = () => {
     <div>
      
         <img
-          src="/birthday-cake1.gif"
+          // src="/birthday-cake1.gif"
+          src={`${import.meta.env.BASE_URL}birthday-cake1.gif`}
           className="w-96 mx-auto"
         />
       
